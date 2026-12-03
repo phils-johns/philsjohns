@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>philjohns DIGITAL — Sites web, design & marketing à Lomé</title>
+<meta name="description" content="Agence digitale à Lomé : sites web sur mesure, graphisme, vidéo, marketing digital, SEO et formations. Devis gratuit sous 24h.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#0b0b0c;--card:#151517;--line:#26262a;--txt:#f4f4f5;--mut:#a1a1aa;--y:#f3b705;--t:#02c0a9;--btn:#0b0b0c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fafaf7;--card:#fff;--line:#e5e5e0;--txt:#111;--mut:#5f5f66;--btn:#0b0b0c}}
+:root[data-theme="light"]{--bg:#fafaf7;--card:#fff;--line:#e5e5e0;--txt:#111;--mut:#5f5f66}
+:root[data-theme="dark"]{--bg:#0b0b0c;--card:#151517;--line:#26262a;--txt:#f4f4f5;--mut:#a1a1aa}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit;text-decoration:none}.w{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800}.bars{display:flex;gap:3px}.bars i{width:5px;height:22px;border-radius:3px}
+.bars i:nth-child(1){background:var(--y)}.bars i:nth-child(2),.bars i:nth-child(4){background:var(--t)}.bars i:nth-child(3){background:#f3b705}
+.links{display:flex;gap:22px;align-items:center;font-size:14px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:15px}
+.p{background:var(--y);color:#111}.g{background:transparent;border:1px solid var(--line);color:var(--txt)}.wa{background:#25d366;color:#07310f}
+.sm{padding:8px 16px;font-size:14px}
+.hero{padding:70px 0 50px;text-align:center}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;color:var(--t);margin-bottom:18px}
+h1{font-size:clamp(32px,6vw,58px);line-height:1.1;letter-spacing:-.02em;max-width:800px;margin:0 auto 16px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--y),var(--t));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);max-width:620px;margin:0 auto 26px;font-size:18px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.trust{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:26px;color:var(--mut);font-size:14px}
+section{padding:60px 0}h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.01em;margin-bottom:8px}.sub{color:var(--mut);margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.c h3{font-size:18px;margin:8px 0 6px}.c p{color:var(--mut);font-size:15px}.ic{font-size:26px}
+.c:hover{border-color:var(--t)}
+.step b{color:var(--y);font-size:28px}
+.pr .c.f{border-color:var(--y);position:relative}.pr .badge{position:absolute;top:-12px;right:18px;background:var(--y);color:#111;font-size:12px;font-weight:800;padding:3px 12px;border-radius:99px}
+.pr ul{list-style:none;padding:0;margin:14px 0;color:var(--mut);font-size:15px}.pr li{padding:4px 0}.pr li:before{content:"✓ ";color:var(--t);font-weight:800}
+.pr .from{font-size:13px;color:var(--mut)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin-top:8px}
+.cta2{background:linear-gradient(135deg,var(--y),var(--t));color:#111;border-radius:24px;padding:44px 24px;text-align:center}
+.cta2 h2{margin-bottom:10px}.cta2 .btn{background:#0b0b0c;color:#fff}
+form{display:grid;gap:12px;max-width:560px;margin:auto}
+input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--txt);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--t)}
+footer{border-top:1px solid var(--line);padding:30px 0 120px;color:var(--mut);font-size:14px;text-align:center}
+.float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.float .btn{box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#inst{display:none}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;gap:6px;padding:8px;border-radius:26px;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 12px 40px rgba(0,0,0,.35);max-width:calc(100% - 20px)}
+.dock a{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:58px;padding:8px 10px;border-radius:18px;font-size:11px;font-weight:600;color:var(--mut);transition:transform .2s,background .2s}
+.dock a span{font-size:22px;line-height:1}
+.dock a:hover{transform:translateY(-8px) scale(1.18);color:var(--txt)}
+.dock a.on{background:color-mix(in srgb,var(--y) 20%,transparent);color:var(--txt)}
+.dock a.cta{background:var(--y);color:#111}
+.dock a.wa2{background:#25d366;color:#07310f}
+@media(max-width:700px){.dock{gap:2px;padding:6px}.dock a{min-width:0;flex:1;padding:6px 4px;font-size:10px}.dock a:hover{transform:none}}
+@media(max-width:700px){.links a:not(.btn){display:none}.hero{padding-top:44px}}
+.i{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.125em;flex:none}
+.ic{color:var(--txt)}.ic .i{width:28px;height:28px}
+.btn .i{width:1.15em;height:1.15em}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+<a href="#top" class="logo"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2.0" y="19.1" width="5" height="8.9" rx="1.6" fill="#f3b705"/><rect x="9.4" y="13.4" width="5" height="14.6" rx="1.6" fill="#02c0a9"/><rect x="16.8" y="5.4" width="5" height="22.6" rx="1.6" fill="#f3b705"/><rect x="24.2" y="10.0" width="5" height="18.0" rx="1.6" fill="#02c0a9"/></svg>philjohns DIGITAL</a>
+<nav class="links"><button class="btn g sm" id="th" aria-label="Thème"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></button><a class="btn p sm" href="#devis">Devis gratuit</a></nav>
+</div></header>
+
+<main id="top">
+<div class="w hero">
+<span class="tag">Agence digitale · Lomé, Togo</span>
+<h1>Un site qui <em>vous amène des clients</em>, pas juste des visiteurs.</h1>
+<p class="lead">Sites web, identité visuelle, vidéo et marketing digital : nous transformons votre présence en ligne en ventes. Réponse sous 24h.</p>
+<div class="cta">
+<a class="btn p" href="#devis">Obtenir mon devis gratuit →</a>
+<a class="btn wa" href="https://wa.me/22879905677?text=Bonjour%20philjohns%20DIGITAL%2C%20j%27ai%20un%20projet." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6A8 8 0 1 1 21 12z"/></svg> WhatsApp</a>
+<button class="btn g" id="inst"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg> Installer l’app</button>
+</div>
+<div class="trust"><span>✓ Devis gratuit</span><span>✓ Paiement Mobile Money accepté</span><span>✓ Livraison rapide</span><span>✓ Support après livraison</span></div>
+</div>
+
+<section id="services"><div class="w">
+<h2>Ce que nous faisons pour vous</h2><p class="sub">Tout ce qu’il faut pour lancer, montrer et vendre votre activité.</p>
+<div class="grid">
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></div><h3>Sites web & applications</h3><p>Sites vitrines, e-commerce et apps web sur mesure, rapides et adaptés au mobile.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 3-2 4-4 4h-2a2 2 0 0 0-1.5 3.3c.6.7.4 2.7-2.5 2.7z"/><circle cx="7.5" cy="11" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16.5" cy="10" r="1"/></svg></div><h3>Graphisme & branding</h3><p>Logo, charte, posters, cartes de visite, menus : une image pro et cohérente.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M22 8l-6 4 6 4z"/></svg></div><h3>Vidéo & voix off</h3><p>Montage, spots promo, voix off et contenus pour vos réseaux sociaux.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></div><h3>Marketing digital & SEO</h3><p>Être trouvé sur Google, gérer vos réseaux et attirer de vrais clients.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7L12 12l8.7-5"/><path d="M12 22V12"/></svg></div><h3>Modélisation 3D</h3><p>Visualisation de structures et de projets avant leur réalisation.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Maintenance système</h3><p>Dépannage, mises à jour et suivi pour que tout continue de tourner.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><h3>Formations</h3><p>Apprenez l’informatique, le design et le montage avec un formateur.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M4 16a4 4 0 0 1 4-4h12"/></svg></div><h3>Produits digitaux</h3><p>Ebooks, guides et fiches PDF pour progresser plus vite.</p></div>
+</div></div></section>
+
+<section id="portfolio"><div class="w">
+<h2>Ils nous ont fait confiance</h2><p class="sub">Quelques projets réalisés : sites, posters, menus, branding.</p>
+<div class="grid">
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg></div><h3>Kourant Consulte</h3><p>Branding et site de réservation pour un cabinet d’ingénierie électrique.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M17 2l-5 5-5-5"/></svg></div><h3>Z-MEDIA</h3><p>Site vitrine avec événements, galerie et formulaire de collaboration.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l2-6h14l2 6v4H3z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg></div><h3>SNtrue</h3><p>Site de location de voitures et de logements : contenu et expérience.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M7 2v3M11 2v3"/></svg></div><h3>T’TIME</h3><p>Refonte complète du menu d’un restaurant-café.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>G-Métal Togo</h3><p>Poster promotionnel pour une entreprise de métallerie.</p></div>
+<div class="c"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M2 9h20M12 22L8 9l4-6 4 6z"/></svg></div><h3>NORA LUX Dubaï</h3><p>Poster pour une boutique de mode, parfums et beauté.</p></div>
+</div></div></section>
+
+<section><div class="w">
+<h2>Comment ça se passe</h2><p class="sub">Simple, clair, sans mauvaise surprise.</p>
+<div class="grid">
+<div class="c step"><b>1</b><h3>Vous nous écrivez</h3><p>Décrivez votre projet via le formulaire ou WhatsApp.</p></div>
+<div class="c step"><b>2</b><h3>Devis sous 24h</h3><p>Une proposition claire avec prix et délais.</p></div>
+<div class="c step"><b>3</b><h3>Création</h3><p>Vous validez chaque étape avant la suite.</p></div>
+<div class="c step"><b>4</b><h3>Livraison & suivi</h3><p>Mise en ligne, formation rapide et support.</p></div>
+</div></div></section>
+
+<section id="tarifs"><div class="w pr">
+<h2>Nos offres</h2><p class="sub">Le prix exact dépend de votre projet : demandez un devis gratuit.</p>
+<div class="grid">
+<div class="c"><h3>Starter</h3><p class="from">Pour démarrer</p><ul><li>Page unique pro</li><li>Adapté mobile</li><li>Bouton WhatsApp</li></ul><a class="btn g" href="#devis">Demander le prix</a></div>
+<div class="c f"><span class="badge">Le plus demandé</span><h3>Business</h3><p class="from">Pour convaincre et vendre</p><ul><li>Site multi-pages</li><li>SEO de base</li><li>Formulaire & analytics</li><li>Identité visuelle</li></ul><a class="btn p" href="#devis">Demander le prix</a></div>
+<div class="c"><h3>Sur mesure</h3><p class="from">Apps, e-commerce, PWA</p><ul><li>Application web</li><li>Paiement en ligne</li><li>Maintenance incluse</li></ul><a class="btn g" href="#devis">Parlons-en</a></div>
+</div></div></section>
+
+<section id="faq"><div class="w">
+<h2>Questions fréquentes</h2><p class="sub">&nbsp;</p>
+<details><summary>Combien de temps pour avoir mon site ?</summary><p>Selon le projet : de quelques jours pour une page simple à quelques semaines pour un site complet. Le délai est précisé dans le devis.</p></details>
+<details><summary>Comment payer ?</summary><p>Mobile Money et autres moyens acceptés. Un acompte lance le projet, le solde est réglé à la livraison.</p></details>
+<details><summary>Puis-je modifier mon site après ?</summary><p>Oui. Nous offrons du support après livraison et des forfaits de maintenance.</p></details>
+<details><summary>Mon site sera-t-il visible sur mobile ?</summary><p>Oui, tous nos sites sont pensés mobile d’abord, rapides et installables comme une application (PWA).</p></details>
+</div></section>
+
+<section id="devis"><div class="w">
+<div class="cta2"><h2>Prêt à lancer votre projet ?</h2><p>Dites-nous l’essentiel, nous revenons vers vous sous 24h.</p></div>
+<br>
+<form id="f">
+<input name="n" placeholder="Votre nom" required>
+<input name="c" placeholder="WhatsApp ou email" required>
+<select name="s"><option>Site web / application</option><option>Graphisme / branding</option><option>Vidéo / voix off</option><option>Marketing / SEO</option><option>Maintenance système</option><option>Formation</option><option>Autre</option></select>
+<textarea name="m" rows="4" placeholder="Décrivez votre projet en quelques mots"></textarea>
+<button class="btn p" type="submit">Envoyer ma demande via WhatsApp →</button>
+<a class="btn g" id="mail" href="mailto:philjohnspro@gmail.com" style="justify-content:center">Ou par email</a>
+</form></div></section>
+</main>
+
+<footer><div class="w">
+<p><b>philjohns DIGITAL</b> · Over The Creativity</p>
+<p>Lomé, Togo · <a href="tel:+22879905677">+228 79 90 56 77</a></p>
+<p><a href="mailto:philjohnspro@gmail.com">philjohnspro@gmail.com</a></p>
+<p>© 2026 philjohns DIGITAL</p>
+</div></footer>
+
+<nav class="dock" aria-label="Navigation">
+<a href="#top" data-s="top"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>Accueil</a>
+<a href="#services" data-s="services"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></span>Services</a>
+<a href="#portfolio" data-s="portfolio"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span>Projets</a>
+<a href="#tarifs" data-s="tarifs"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1"/></svg></span>Offres</a>
+<a href="#devis" data-s="devis" class="cta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>Devis</a>
+<a href="https://wa.me/22879905677?text=Bonjour%20philjohns%20DIGITAL" target="_blank" rel="noopener" class="wa2"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6A8 8 0 1 1 21 12z"/></svg></span>WhatsApp</a>
+</nav>
+
+<script>
+const R=document.documentElement,tb=document.getElementById('th');
+try{const s=localStorage.getItem('th');if(s)R.dataset.theme=s}catch(e){}
+tb.onclick=()=>{const d=(R.dataset.theme||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'))==='dark'?'light':'dark';R.dataset.theme=d;try{localStorage.setItem('th',d)}catch(e){}};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+const t=`Bonjour philjohns DIGITAL, je suis ${d.get('n')}.\nService : ${d.get('s')}\nProjet : ${d.get('m')||'-'}\nContact : ${d.get('c')}`;
+window.open('https://wa.me/22879905677?text='+encodeURIComponent(t),'_blank')};
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.dock a[data-s]').forEach(a=>a.classList.toggle('on',a.dataset.s===e.target.dataset.k))}),{rootMargin:'-40% 0px -55% 0px'});
+[['top','.hero'],['services','#services'],['portfolio','#portfolio'],['tarifs','#tarifs'],['devis','#devis']].forEach(([k,s])=>{const el=document.querySelector(s);if(el){el.dataset.k=k;ob.observe(el)}});
+let dp;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;inst.style.display='inline-flex'});
+inst.onclick=async()=>{if(dp){dp.prompt();dp=null;inst.style.display='none'}};
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
