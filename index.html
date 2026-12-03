@@ -14,7 +14,13 @@
 :root[data-theme="light"]{--bg:#fafaf7;--card:#fff;--line:#e5e5e0;--txt:#111;--mut:#5f5f66}
 :root[data-theme="dark"]{--bg:#0b0b0c;--card:#151517;--line:#26262a;--txt:#f4f4f5;--mut:#a1a1aa}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:var(--bg);color:var(--txt);font:700 16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{background:var(--bg);color:var(--txt);font:700 16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;isolation:isolate;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(110px);opacity:.12;pointer-events:none;z-index:-1}
+body:before{left:-180px;top:18%;background:var(--y);animation:blurFloatA 14s ease-in-out infinite alternate}
+body:after{right:-180px;bottom:8%;background:var(--t);animation:blurFloatB 18s ease-in-out infinite alternate}
+@keyframes blurFloatA{from{transform:translate3d(0,-8%,0) scale(.9)}to{transform:translate3d(35vw,12%,0) scale(1.12)}}
+@keyframes blurFloatB{from{transform:translate3d(0,10%,0) scale(1)}to{transform:translate3d(-30vw,-18%,0) scale(.88)}}
+@media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
 a{color:inherit;text-decoration:none}.w{max-width:1080px;margin:auto;padding:0 20px}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:60px}
